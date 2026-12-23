@@ -42,14 +42,14 @@
     "prepublishOnly": "npm run build"
   },
   "peerDependencies": {
-    "@bakissation/tasdid": "^1.2.0",
-    "@bakissation/dinar": "^1.1.0"
+    "@bakissation/tasdid": "^2.0.0",
+    "@bakissation/dinar": "^2.0.0"
   },
   "devDependencies": {
-    "@bakissation/dinar": "^1.1.0",
-    "@bakissation/satim": "^2.0.0",
-    "@bakissation/satim-testing": "^1.0.1",
-    "@bakissation/tasdid": "^1.2.0",
+    "@bakissation/dinar": "^2.0.0",
+    "@bakissation/satim": "^3.0.0",
+    "@bakissation/satim-testing": "^2.0.0",
+    "@bakissation/tasdid": "^2.0.0",
     "@eslint/js": "^9.18.0",
     "@types/node": "^20.10.0",
     "eslint": "^9.18.0",
