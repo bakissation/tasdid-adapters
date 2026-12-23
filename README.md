@@ -110,7 +110,7 @@ Errors map by code: `INVALID_INPUT → 400`, `NOT_FOUND → 404`, refund/transit
 
 ## Footprint
 
-Zero framework dependency. Peers: `@bakissation/tasdid` + `@bakissation/dinar` (you already have them). One package, subpath entries — `/fetch` (Next.js App Router, Hono, Remix / React Router v7, SvelteKit, Workers, Bun, Deno) + `/node` (Express, Connect, Fastify, NestJS), same headless core (the `.` export, `createPaymentHandlers`).
+Zero framework dependency. Peers: `@bakissation/tasdid` 2 + `@bakissation/dinar` 2 (list them in your app; with tasdid 1, use `npm i @bakissation/tasdid-adapters@1`). One package, subpath entries — `/fetch` (Next.js App Router, Hono, Remix / React Router v7, SvelteKit, Workers, Bun, Deno) + `/node` (Express, Connect, Fastify, NestJS), same headless core (the `.` export, `createPaymentHandlers`).
 
 ## License
 
